@@ -1,0 +1,11 @@
+aws:
+  region_name: "us-east-1"                
+  s3_bucket: "sismos-datalake-bigdata-2025"   
+  landing_prefix: "landing/"
+
+streaming:
+  batch_size: 100     
+  sleep_seconds: 2        
+
+data:
+  local_raw_csv: "data/raw/seismic_data.csv"
